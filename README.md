@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi 👋 I'm Deepti
 
-<!--
-**Deeptipancholi/Deeptipancholi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MSc Statistics | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I have a background in Statistics and I'm currently learning Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🐍 Currently Learning
+- Python
+- Object-Oriented Programming (OOP)
+
+### 🎓 Background
+- MSc in Statistics
+- Currently exploring the field of Data Analytics
+
+### 🚀 Goals
+To build strong programming and data analytics skills and work on real-world projects.
