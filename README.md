@@ -1,16 +1,26 @@
-# Hi 👋 I'm Deepti
+# Hi 👋, I'm Deepti
 
-### MSc Statistics | Aspiring Data Analyst
+### Statistics Background | Aspiring Data Analyst
 
-I have a background in Statistics and I'm currently learning Python.
+I'm interested in Data Analytics and enjoy working with data to discover meaningful insights. Currently developing my skills in Python, SQL, and Microsoft Excel.
 
-### 🐍 Currently Learning
-- Python
-- Object-Oriented Programming (OOP)
+### 💻 Technical Skills
+- **Programming:** Python
+- **Libraries:** Pandas, NumPy, Matplotlib
+- **Database:** SQL (PostgreSQL)
+- **Tools:** Microsoft Excel
+- **Concepts:** OOP, Data Cleaning, EDA, Data Visualization
 
-### 🎓 Background
-- MSc in Statistics
-- Currently exploring the field of Data Analytics
+### 📂 Projects
+- Student Management System – Python, OOP, CSV
+- Word Guessing Game – Python, OOP
+- Data Analysis Projects – Python & Excel
 
-### 🚀 Goals
-To build strong programming and data analytics skills and work on real-world projects.
+### 🌱 Currently Learning
+- Advanced Python & Pandas
+- SQL
+- Excel for Data Analysis
+- Exploratory Data Analysis
+
+### 🎯 Goals
+To strengthen my analytical skills, build real-world projects, and grow as a Data Analyst.
